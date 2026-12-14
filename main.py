@@ -1,6 +1,6 @@
 # Main project file
 # Main branch update
-print('Hello, team') 
+print('Hello, class')
 
 
 def greet(name):
